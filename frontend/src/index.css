@@ -1,0 +1,79 @@
+/* LeveledLife Chronicle — Global Styles
+   Version: v0.2.0
+   Theme: Solo Leveling dark aesthetic with blue glow accents */
+
+/* ---- CSS Variables (Design Tokens) ---- */
+:root {
+  /* Background colors */
+  --bg-primary: #0a0a0f;
+  --bg-card: #12121a;
+  --bg-elevated: #1a1a28;
+
+  /* Text colors */
+  --text-primary: #e8e8ff;
+  --text-secondary: #8888aa;
+  --text-muted: #555577;
+
+  /* Accent — blue glow */
+  --accent-blue: #4d9fff;
+  --accent-glow: rgba(77, 159, 255, 0.4);
+  --accent-glow-strong: rgba(77, 159, 255, 0.7);
+
+  /* Status colors */
+  --color-success: #44ff88;
+  --color-warning: #ffaa44;
+  --color-danger: #ff4466;
+
+  /* Spacing and sizing */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Font */
+  --font-primary: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+/* ---- Reset & Base ---- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---- Scrollbar Styling (dark theme) ---- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-sm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* ---- Utility Classes ---- */
+.glow-text {
+  color: var(--accent-blue);
+  text-shadow: 0 0 10px var(--accent-glow);
+}
+
+.glow-box {
+  box-shadow: 0 0 15px var(--accent-glow);
+  border: 1px solid rgba(77, 159, 255, 0.2);
+}

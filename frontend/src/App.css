@@ -1,0 +1,104 @@
+/* LeveledLife Chronicle — App Component Styles
+   Version: v0.2.0
+   Solo Leveling system popup aesthetic */
+
+/* ---- App Shell ---- */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* ---- Header ---- */
+.app-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+}
+
+.app-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  font-style: italic;
+}
+
+/* ---- Main Content ---- */
+.app-main {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* ---- Status Card ---- */
+.status-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+}
+
+.status-card h2 {
+  color: var(--accent-blue);
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1.5rem;
+}
+
+.status-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.status-label {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.status-value {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* ---- Status Colors ---- */
+.text-success {
+  color: var(--color-success);
+}
+
+.text-warning {
+  color: var(--color-warning);
+}
+
+.status-error {
+  color: var(--color-danger);
+  padding: 1rem;
+  background: rgba(255, 68, 102, 0.1);
+  border-radius: var(--radius-md);
+}
+
+.status-loading {
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 1rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* ---- Animations ---- */
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
