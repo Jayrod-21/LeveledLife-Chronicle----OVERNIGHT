@@ -1,0 +1,91 @@
+/* LeveledLife Chronicle — XP Bar Styles
+   Version: v0.5.0 */
+
+.xp-bar-container {
+  width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+.xp-bar-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.xp-bar-label {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.xp-bar-level {
+  color: var(--accent-blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* The background track */
+.xp-bar-track {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* The filled portion */
+.xp-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+/* Color variants */
+.xp-bar-blue {
+  background: linear-gradient(90deg, #2266cc, var(--accent-blue));
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.xp-bar-green {
+  background: linear-gradient(90deg, #22cc66, #44ff88);
+  box-shadow: 0 0 10px rgba(68, 255, 136, 0.4);
+}
+
+.xp-bar-purple {
+  background: linear-gradient(90deg, #8844cc, #bb66ff);
+  box-shadow: 0 0 10px rgba(187, 102, 255, 0.4);
+}
+
+/* Animated shimmer on the bar */
+.xp-bar-fill::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 100%
+  );
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* XP numbers below the bar */
+.xp-bar-numbers {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.25rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
