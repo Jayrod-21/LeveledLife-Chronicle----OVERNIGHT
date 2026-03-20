@@ -1,0 +1,218 @@
+/* LeveledLife Chronicle — Avatar & Office Page Styles
+   Version: v0.5.0 */
+
+.avatar-office-page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* View toggle */
+.view-toggle {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 0.6rem;
+  background: var(--bg-card);
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.toggle-active {
+  background: rgba(77, 159, 255, 0.15);
+  color: var(--accent-blue);
+}
+
+/* ---- Avatar View ---- */
+.avatar-display {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.avatar-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Simple CSS avatar placeholder until SVG system */
+.avatar-silhouette {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-head {
+  width: 60px;
+  height: 60px;
+  background: rgba(77, 159, 255, 0.15);
+  border: 2px solid rgba(77, 159, 255, 0.4);
+  border-radius: 50%;
+}
+
+.avatar-body {
+  width: 80px;
+  height: 100px;
+  background: rgba(77, 159, 255, 0.1);
+  border: 2px solid rgba(77, 159, 255, 0.3);
+  border-radius: 8px 8px 0 0;
+  margin-top: -5px;
+}
+
+.avatar-class-badge {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.avatar-stats {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.stat-label {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.stat-value {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.customize-section, .unlock-list {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+}
+
+.placeholder-text {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-style: italic;
+  text-align: center;
+}
+
+/* ---- Office View ---- */
+.office-display {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.office-room {
+  position: relative;
+  height: 250px;
+  background: linear-gradient(180deg, #0d0d18 0%, #14141f 60%, #1a1a2a 100%);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.room-floor {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40%;
+  background: linear-gradient(180deg, #1a1a28, #141420);
+  border-top: 1px solid rgba(77, 159, 255, 0.1);
+}
+
+.room-wall {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.office-item {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.office-item:hover {
+  transform: scale(1.1);
+}
+
+.item-desk { bottom: 30%; left: 40%; }
+.item-locked:nth-child(4) { bottom: 50%; left: 10%; }
+.item-locked:nth-child(5) { bottom: 55%; right: 15%; }
+.item-locked:nth-child(6) { bottom: 25%; right: 10%; }
+
+.item-icon {
+  font-size: 1.5rem;
+}
+
+.item-label {
+  font-size: 0.6rem;
+  color: var(--text-muted);
+}
+
+.item-locked .item-icon {
+  opacity: 0.4;
+}
+
+/* Unlock list */
+.unlock-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.unlock-icon {
+  font-size: 1.1rem;
+  width: 1.5rem;
+  text-align: center;
+}
+
+.unlock-name {
+  flex: 1;
+  font-size: 0.85rem;
+}
+
+.unlock-status {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.unlocked {
+  color: var(--color-success);
+}
+
+.locked {
+  color: var(--text-muted);
+}

@@ -1,0 +1,30 @@
+# LeveledLife Chronicle — Backend Dependencies
+# Version: v0.2.0
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+alembic==1.14.0
+
+# Data validation
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# Auth (schema-ready, disabled in v1)
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# AI / API clients
+anthropic==0.43.0
+openai==1.58.1
+
+# File handling
+python-multipart==0.0.18
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.28.1

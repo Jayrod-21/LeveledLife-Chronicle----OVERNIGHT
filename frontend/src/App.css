@@ -1,0 +1,101 @@
+/* LeveledLife Chronicle — App Shell Styles
+   Version: v0.5.0
+   Solo Leveling system popup aesthetic */
+
+/* ---- App Shell ---- */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 4rem; /* Space for bottom nav */
+}
+
+/* ---- Header ---- */
+.app-header {
+  text-align: center;
+  padding: 1.25rem 1rem 0.75rem;
+  position: sticky;
+  top: 0;
+  background: var(--bg-primary);
+  z-index: 50;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.app-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+/* ---- Main Content ---- */
+.app-main {
+  flex: 1;
+  padding: 1rem;
+}
+
+/* ---- Shared Utility Classes ---- */
+.glow-text {
+  color: var(--accent-blue);
+  text-shadow: 0 0 10px var(--accent-glow);
+}
+
+.glow-box {
+  box-shadow: 0 0 15px rgba(77, 159, 255, 0.08);
+  border: 1px solid rgba(77, 159, 255, 0.12);
+}
+
+/* Global button styles */
+.btn-primary {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #2266cc, var(--accent-blue));
+  border: none;
+  border-radius: var(--radius-md);
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-family: var(--font-primary);
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 15px var(--accent-glow);
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Loading and error states */
+.page-loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.page-error {
+  text-align: center;
+  padding: 2rem;
+  color: var(--color-danger);
+}
+
+.empty-state {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-style: italic;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}

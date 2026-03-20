@@ -1,0 +1,164 @@
+/* LeveledLife Chronicle — Chronicle Page Styles
+   Version: v0.5.0 */
+
+.chronicle-page {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.generate-btn {
+  margin-bottom: 1rem;
+}
+
+/* ---- Narrative Cards ---- */
+.narrative-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.narrative-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+.narrative-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.narrative-dates {
+  color: var(--accent-blue);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.narrative-created {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+}
+
+.narrative-content {
+  color: var(--text-primary);
+  line-height: 1.8;
+  font-size: 0.9rem;
+}
+
+.narrative-content p {
+  margin-bottom: 1rem;
+  text-indent: 1.5rem;
+}
+
+.narrative-content p:first-child {
+  text-indent: 0;
+}
+
+.narrative-content p:first-child::first-letter {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  float: left;
+  margin-right: 0.25rem;
+  line-height: 1;
+}
+
+/* ---- Timeline ---- */
+.timeline-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+/* Vertical line connecting timeline dots */
+.timeline-entries::before {
+  content: "";
+  position: absolute;
+  left: 0.55rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(77, 159, 255, 0.2);
+}
+
+.timeline-entry {
+  position: relative;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -1.25rem;
+  top: 1.25rem;
+  width: 10px;
+  height: 10px;
+  background: var(--accent-blue);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+.timeline-date {
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+}
+
+.timeline-tone {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.4rem;
+  background: rgba(77, 159, 255, 0.1);
+  border-radius: var(--radius-sm);
+  font-size: 0.65rem;
+  color: var(--accent-blue);
+  text-transform: capitalize;
+}
+
+.timeline-summary {
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+
+.timeline-themes {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.5rem;
+}
+
+/* Pagination */
+.timeline-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.page-btn {
+  padding: 0.4rem 0.8rem;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+}
+
+.page-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.page-info {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}

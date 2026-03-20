@@ -1,0 +1,113 @@
+/* LeveledLife Chronicle — Achievements Page Styles
+   Version: v0.5.0 */
+
+.achievements-page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Filter tabs */
+.filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filter-tab {
+  padding: 0.4rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  transition: all 0.15s ease;
+}
+
+.filter-active {
+  background: rgba(77, 159, 255, 0.15);
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
+}
+
+/* Achievement cards */
+.achievement-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ach-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+}
+
+.ach-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.ach-icon {
+  font-size: 1.5rem;
+  color: #ffd700;
+  line-height: 1;
+}
+
+.ach-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ach-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.ach-meta {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+  text-transform: capitalize;
+}
+
+.ach-xp {
+  color: var(--color-success);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.ach-desc {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  line-height: 1.5;
+}
+
+.btn-confirm {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: rgba(68, 255, 136, 0.1);
+  border: 1px solid rgba(68, 255, 136, 0.3);
+  border-radius: var(--radius-md);
+  color: var(--color-success);
+  cursor: pointer;
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.btn-confirm:hover {
+  background: rgba(68, 255, 136, 0.2);
+  box-shadow: 0 0 10px rgba(68, 255, 136, 0.2);
+}
+
+.ach-confidence {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
