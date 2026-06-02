@@ -31,7 +31,8 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:3000",   # React dev server
+        "http://localhost:3000",   # React dev server (default)
+        "http://localhost:3001",   # React dev server (custom port)
         "http://frontend:3000",    # Docker internal
     ],
     allow_credentials=True,
